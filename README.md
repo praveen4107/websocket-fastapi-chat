@@ -4,12 +4,12 @@ A modern, responsive real-time chat application built with FastAPI + WebSocket (
 
 ## Features
 
-- 🚀 Real-time messaging with WebSocket
-- 💬 Multiple chat rooms
-- 📱 Fully responsive design with dark theme
-- 💾 Message persistence with PostgreSQL
-- 🔄 Auto-scroll to latest messages
-- 👤 User presence indicators
+- Real-time messaging with WebSocket
+- Multiple chat rooms
+- Fully responsive design with dark theme
+- Message persistence with PostgreSQL
+- Auto-scroll to latest messages
+- User presence indicators
 
 ## Tech Stack
 
@@ -112,10 +112,3 @@ postgresql://postgres:postgres@localhost:5432/chatdb
 ```
 
 Tables are automatically created on first run.
-
-## Troubleshooting
-
-- **Backend won't start:** Ensure venv is activated, dependencies installed, and PostgreSQL is running with `chatdb` database created
-- **Database connection error:** Verify PostgreSQL is running (`pg_isready`) and check `DATABASE_URL` in `.env` or default config
-- **Frontend can't connect:** Ensure backend is running on port 8000
-- **WebSocket fails:** Check both services are running and no firewall blocking
